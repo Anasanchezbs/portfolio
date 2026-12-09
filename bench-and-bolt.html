@@ -19,11 +19,11 @@
 </nav>
 <main id="main" class="wrap">
 <h1>Bench &amp; Bolt (group project)</h1>
-<p><span class="badge wip">In progress: plan stage. There is no working app yet.</span></p>
+<p><span class="badge wip">In progress: working app built by Megha Patel; my part so far was the plan review</span></p>
 <p class="muted">IS218 group project with Megha Patel · <a href="https://github.com/mp2395/is218-bench-and-bolt">Shared repository</a> · <a href="https://github.com/mp2395/is218-bench-and-bolt/blob/main/SPEC.md">Shared plan (SPEC.md)</a></p>
 
 <h2>Problem</h2>
-<p>Bench &amp; Bolt is a fictional bike-repair shop (an instructor-provided customer scenario). Repair requests arrive in scattered notes. We're building a small Python program a shop coordinator uses to record a request, see it in a queue, update its status, and have it still there after the program restarts.</p>
+<p>Bench &amp; Bolt is a fictional bike-repair shop (an instructor-provided customer scenario). Repair requests arrive in scattered notes. The team agreed on a small Python program a shop coordinator uses to record a request, see it in a queue, update its status, and have it still there after the program restarts.</p>
 
 <h2>Our decisions</h2>
 <ul>
@@ -32,23 +32,30 @@
   <li><strong>Strict status rules:</strong> Pending review → Accepted or Declined; Accepted → Completed. Anything else is rejected without changing saved data.</li>
 </ul>
 
-<h2>Who does what</h2>
+<h2>Who planned to do what</h2>
+<p>This was the split in our plan. What actually happened is in the next section.</p>
 <table>
   <tr><th>Member</th><th>Design</th><th>Development</th><th>Testing and review</th></tr>
   <tr><td><strong>Ana (me)</strong></td><td>Queue and detail layout, status messages</td><td>Queue/detail views, JSON saving and loading, status updates</td><td>Status-change and restart tests; review Megha's prompts and input checks</td></tr>
   <tr><td>Megha Patel</td><td>Intake prompts and error messages</td><td>Request validation and creation</td><td>Intake tests; review my queue, status changes and restart results</td></tr>
 </table>
 
-<h2>Evidence so far</h2>
-<ul>
-  <li>Agreed four stories, data rules and status rules: <a href="https://github.com/mp2395/is218-bench-and-bolt/blob/main/SPEC.md">SPEC.md</a></li>
-  <li>My plan review: <a href="https://github.com/mp2395/is218-bench-and-bolt/issues/2">Issue #2</a>, which pointed out that the plan's status line claimed review was "confirmed" while the evidence sections said "pending."</li>
-  <li>Code and tests: <span class="badge planned">Planned</span></li>
-</ul>
+<h2>What actually happened</h2>
+<table>
+  <tr><th>Work</th><th>Who</th><th>Evidence</th></tr>
+  <tr><td>Working app: add a request, queue, status changes, handoff summary, saved file that survives a restart</td><td>Megha Patel</td><td><a href="https://github.com/mp2395/is218-bench-and-bolt/blob/main/main.py">main.py</a> · <a href="https://github.com/mp2395/is218-bench-and-bolt#integrated-build">team README</a></td></tr>
+  <tr><td>7 automated tests, including "Pending review can't jump to Completed" and "a damaged save file isn't overwritten"</td><td>Megha Patel</td><td><a href="https://github.com/mp2395/is218-bench-and-bolt/blob/main/test_main.py">test_main.py</a></td></tr>
+  <tr><td>Plan review: I pointed out the plan's status line said review was "confirmed" while its evidence sections said "pending"</td><td>Ana (me)</td><td><a href="https://github.com/mp2395/is218-bench-and-bolt/issues/2">Issue #2</a></td></tr>
+</table>
+<p>The queue, saving and status work the plan assigned to me ended up in Megha's build, so I'm not claiming it.</p>
 
 <h2>Honest limits</h2>
-<p>Only the plan exists so far. My next step is the queue view and JSON saving, with tests that show records survive a restart and invalid status changes are rejected.</p>
+<ul>
+  <li>My own hands-on check of the final app (running it, trying a rejected status change, restarting it) is <span class="badge planned">Planned</span>.</li>
+  <li>A real classmate's walkthrough of the app is <span class="badge planned">Planned</span> for the in-class swap.</li>
+  <li>The customer's one requested change (a "Needs follow-up" flag) hasn't been made or deferred with a reason yet.</li>
+</ul>
 </main>
-<footer class="wrap"><a href="index.html">Back to home (analyst layout)</a> · <a href="story.html">Story layout</a></footer>
+<footer class="wrap"><a href="index.html">Back to home</a> · Last updated December 8, 2026</footer>
 </body>
 </html>
