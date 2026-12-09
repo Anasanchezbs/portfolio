@@ -4,6 +4,23 @@
 - **Career research site:** https://anasanchezbs.github.io/is218-career-research/
 - **Programming research site:** https://anasanchezbs.github.io/IS218-ExpenseLogger/
 
+## Improve and Hand Off
+
+**Date:** December 8, 2026 · **Reviewer:** Megha Patel · **Issue:** [#1 Peer review](https://github.com/Anasanchezbs/portfolio/issues/1)
+
+**Task I gave (no coaching):** find (1) my group project and what part of it I did, (2) the code repository for my individual project, (3) my résumé and my LinkedIn.
+
+| Step | What happened |
+|---|---|
+| What the reviewer saw | Found everything, including my plan-review role on Bench & Bolt. Confusing: cards paired "in progress" with "checks done" or test counts, so she couldn't tell what was unfinished. Couldn't find: a résumé PDF (the page told readers to print it themselves). Megha couldn't access GitHub, so she texted the feedback and I posted it in the issue word for word. |
+| My change | Every project card and case study now has a **Done:** line and a **Still to do:** line instead of one mixed label ([commit 8958dfb](https://github.com/Anasanchezbs/portfolio/commit/8958dfb0696ba49ee6204b0c9bee10c998a25b3b)). Added a one-page [résumé PDF](https://anasanchezbs.github.io/portfolio/resume.pdf) made from the web version, so it leaves out my phone number and home town, with a "Résumé PDF" button on the home page and a download link on the résumé page. |
+| Why | My reader is a recruiter who skims: they need to see in one glance what works today and what doesn't, and most recruiters expect a PDF they can save or forward. |
+| Retry | **Pending:** Megha repeats the same task and adds her result to issue #1. |
+
+**Group case study:** the [Bench & Bolt page](https://anasanchezbs.github.io/portfolio/bench-and-bolt.html) is kept up to date with what the team finished and who did it; I'll update it again if the team adds the customer's requested change.
+
+**Final demo (Dec 9 or 11):** same links as above.
+
 ## Integrated Build
 
 **Checkpoint date:** December 8, 2026.
