@@ -47,4 +47,6 @@ body.story .chapter { background:#fff; border-radius:10px; padding:20px 24px; ma
 body.story .chapter h2 { margin-top:0; }
 
 @media (max-width:600px) { body.story .hero h1 { font-size:2rem; } body.analyst .hero h1 { font-size:1.7rem; } }
+/* Phone check, Dec 8: the 4-column Bench & Bolt table was 17px wider than a 375px screen. */
+@media (max-width:600px) { table { font-size:.85rem; } th, td { padding:6px 6px; overflow-wrap:anywhere; } }
 @media print { .topnav, .btns, footer { display:none; } }
